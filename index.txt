@@ -1,0 +1,9 @@
+Hotel(Hotel_id (Primary Key), Hotel_name,#type_id)
+
+Room (Room_id (Primary Key), Floor, #Hotel_id, #Category_id)
+
+Type (Type_id (Primary Key), Type_name, Price, Beds_numbers)
+
+Category (Category_id (Primary Key), Category_name)
+
+Employee (#Employee_id (Primary Key),Employee_name,Employee_Specialty,#Hotel_id)
